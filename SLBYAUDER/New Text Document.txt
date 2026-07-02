@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>HTML Map Image</title>
+</head>
+<body>
+	<img src='workplace.jpg' usemap='#map'>
+	<map name='map'>
+		<area shape='circle' coords='341.0,269.0' title='coffee' href=''>
+		<area shape='rect' coords='' title='laptop' href=''>
+		<area shape='rect' coords='' title='iphone' href=''>
+	</map>
+</body>
+</html>
