@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Taj Mahal</title>
+</head>
+<body>
+	<h1>Taj Mahal</h1>
+	<hr>
+	<img src="../images/taj_mahal.jpg" alt="Taj Mahal" width="400">
+	<h2><ins>About the Wonder</ins></h2>
+	<p> The Taj Mahal is an ivory-white marble mausoleum on the southern bank of the Yamuna River in the Indian city of Agra. It was commissioned in 1631 by the Mughal emperor Shah Jahan to house the tomb of his favorite wife, Mumtaz Mahal.
+	</p>
+
+	<p style="text-align: center"><i>"The monument stands as the ultimate historical symbol of love and the crown jewel of Indo-Islamic architecture."</i></p>
+
+	<h2><ins>Key Facts:</ins></h2>
+	<ul>
+		<li> 
+			<b>Commissioned By:</b> Emperor Shah Jahan
+		</li>
+		<li>
+			<b>Material:</b> Gleaming translucent white marble
+		</li>
+		<li>
+			<b>Key Feature:</b> Perfect symmetry and reflecting pools
+		</li>
+	</ul>
+	<hr>
+	<footer>
+		<a href="../mainpage.html" title="Go back to Main Page"><b><ins>← Back to Main Page</ins></b></a>
+	</footer>
+</body>
+</html>
